@@ -1,0 +1,68 @@
+
+#projects{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    overflow: hidden;
+}
+
+.slider{
+    width: 90%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    gap: 30px;
+    scrollbar-width: none;
+    padding: 20px;
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+#Va{
+    font-size: 4vmax;
+    background: linear-gradient(to right,rgb(155, 10, 53),white);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+}
+
+/* Responsive styles for Projects */
+@media (max-width: 750px) {
+    #projects {
+        height: auto;
+        min-height: 100vh;
+        padding: 20px 0;
+    }
+    
+    #Va {
+        font-size: 6vmax;
+        padding: 0 20px;
+    }
+    
+    .slider {
+        width: 95%;
+        height: 200px;
+        gap: 20px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    #Va {
+        font-size: 7vmax;
+    }
+    
+    .slider {
+        height: 180px;
+        gap: 15px;
+        padding: 10px;
+    }
+}
